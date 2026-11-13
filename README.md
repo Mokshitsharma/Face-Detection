@@ -1,4 +1,20 @@
-# Face detection
+<!-- readme-refresh 2026-11 -->
+<div align="center">
+
+# 🙂 Face Detection
+
+**Real-time webcam face detection**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+
+</div>
+
+## ✨ Highlights
+
+- Haar cascade face detection
+- Runs live on the webcam feed
+
+<!-- body -->
 Here is a README file for the face detection project on GitHub:
 
 ***
@@ -54,3 +70,7 @@ This project is open-source and available under the MIT License.
 ***
 
 This README provides a clear description, usage instructions, and basic project details for your face detection code. Let me know if you want it customized further!
+
+---
+
+<div align="center"><sub>Built by <a href="https://github.com/Mokshitsharma">Mokshit Sharma</a> · <a href="https://mokshitsharma27.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/mokshit-sharma-75b5ab305">LinkedIn</a></sub></div>
