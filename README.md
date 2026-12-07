@@ -21,6 +21,11 @@ in a live video. This project shows that step in the simplest working form.
 
 <!-- body -->
 
+## Solution
+
+A short OpenCV script that reads the webcam, runs a pre-trained Haar cascade on each frame and draws a box
+around every face it finds.
+
 ## Features
 
 - Real-time face detection from the default webcam.
