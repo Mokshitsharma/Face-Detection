@@ -20,7 +20,6 @@ in a live video. This project shows that step in the simplest working form.
 - Runs live on the webcam feed
 
 <!-- body -->
-Here is a README file for the face detection project on GitHub:
 
 ***
 
@@ -53,7 +52,7 @@ pip install opencv-python
 Run the Python script to start the face detection:
 
 ```bash
-python face_detection.py
+python facedetection.py
 ```
 
 - A window will open showing live video from your webcam with detected faces highlighted.
@@ -94,7 +93,6 @@ This project is open-source and available under the MIT License.
 
 ***
 
-This README provides a clear description, usage instructions, and basic project details for your face detection code. Let me know if you want it customized further!
 
 ---
 
