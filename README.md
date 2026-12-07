@@ -9,6 +9,11 @@
 
 </div>
 
+## Problem statement
+
+Many camera features (auto-focus, attendance, blurring faces for privacy) start with one step: finding faces
+in a live video. This project shows that step in the simplest working form.
+
 ## ✨ Highlights
 
 - Haar cascade face detection
@@ -63,6 +68,26 @@ python face_detection.py
 - Displays the resulting video stream with detections.
 - Exits cleanly on pressing `q`.
 
+## Architecture
+
+```
+Webcam frame -> grayscale -> Haar cascade (frontal face) -> rectangles drawn -> display window (q to quit)
+```
+
+## Tech stack
+
+Python, OpenCV.
+
+## Results
+
+Detects frontal faces live on a laptop webcam in real time.
+
+## Limitations and future work
+
+- Haar cascades miss side faces and struggle in poor light.
+- A DNN detector (OpenCV's SSD or MediaPipe) would be more accurate.
+
+
 ## License
 
 This project is open-source and available under the MIT License.
@@ -74,3 +99,5 @@ This README provides a clear description, usage instructions, and basic project 
 ---
 
 <div align="center"><sub>Built by <a href="https://github.com/Mokshitsharma">Mokshit Sharma</a> · <a href="https://mokshitsharma27.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/mokshit-sharma-75b5ab305">LinkedIn</a></sub></div>
+
+<!-- 8-layer -->
